@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+    padding: 30px;
+}
+form {
+    background: white;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 30px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+h1 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+p.description {
+    font-size: 14px;
+    margin-bottom: 25px;
+    color: #555;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 6px;
+}
+select,
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.radio-group,
+.checkbox-group {
+    margin-top: 6px;
+}
+.radio-group label,
+.checkbox-group label {
+    font-weight: normal;
+    display: block;
+    margin-bottom: 5px;
+}
+.currency-input {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.currency-input input {
+    width: 70px;
+}
+textarea {
+    resize: vertical;
+    height: 100px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+th, td {
+    text-align: center;
+    padding: 8px;
+    border: 1px solid #ccc;
+}
+th {
+    background: #f0f0f0;
+    font-size: 14px;
+}
+td label {
+    display: block;
+    font-weight: normal;
+}
+.submit-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #eee;
+    border: 1px solid #aaa;
+    font-size: 14px;
+    cursor: pointer;
+}
+.submit-btn:hover {
+    background: #ddd;
+}
